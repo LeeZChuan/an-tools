@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">定时点击器</string>
+    <string name="accessibility_description">到指定时间自动点击屏幕上指定的位置。仅执行点击手势,不读取屏幕内容。</string>
+</resources>
